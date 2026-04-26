@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "xb4X0kERswgCf6KlXGW5PAvgk954ckCTjTDWqGALiho=",
+  "Source": "webapi-microsoft-learn-Csharp",
+  "BasePath": "_content/webapi-microsoft-learn-Csharp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
